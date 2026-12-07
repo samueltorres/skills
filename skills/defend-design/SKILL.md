@@ -1,5 +1,5 @@
 ---
-name: "whiteboard-defense-drill"
+name: "defend-design"
 description: "Use when the user wants to be quizzed on a system, repo, or design they built or are learning, so they can explain and defend how it works and why it was built that way."
 ---
 
