@@ -1,5 +1,5 @@
 ---
-name: "agent-guidance-to-checks"
+name: "enforce-guidance"
 description: "Use when asked to clean up a repo for coding agents: audit AGENTS.md, CLAUDE.md, skills and rules docs, convert guidance into lints, types and tests, and keep only text proven to matter."
 ---
 
