@@ -1,5 +1,5 @@
 ---
-name: "state-machine-bug-hunt"
+name: "hunt-invariants"
 description: "Use when asked to hunt for deep bugs in a codebase by finding implicit state machines and invariants, modeling them (TLA+, Lean, or property tests), and surfacing counterexamples."
 ---
 
